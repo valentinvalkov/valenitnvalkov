@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "orak-bi": {
+      "type": "http",
+      "url": "http://10.90.0.13:10001/mcp",
+      "description": "ORAK BI Server - достъп до DuckDB база с OLAP данни"
+    }
+  }
+}
